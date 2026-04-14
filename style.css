@@ -182,6 +182,7 @@ nav #nav2 {
     min-height: 100vh;
     width: 100%;
     padding: 8vw 0;
+    background-color: #EFEAE3;
 }
 
 #moving-text {
@@ -307,4 +308,76 @@ nav #nav2 {
     to {
         transform: translate(20%, 10%);
     }
+}
+
+#page3 {
+    min-height: 100vh;
+    width: 100%;
+    background-color: #EFEAE3;
+    position: relative;
+}
+
+#element {
+    height: 120px;
+    width: 100%;
+    /* background-color: #fe810d; */
+    border-bottom: 1px solid #858585c9;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2vw;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+#element h1 {
+    font-size: 3vw;
+    z-index: 99;
+}
+
+.page3-right {
+    z-index: 99;
+}
+
+.page3-right p {
+    font-size: 1.05vw;
+    font-family: roman;
+    font-weight: 100;
+    text-align: right;
+}
+
+.page3-right .second-p {
+    font-size: 1.05vw;
+    font-family: roman;
+    font-weight: 100;
+    text-align: right;
+    color: #858585c9;
+}
+
+#element .overlay {
+    height: 100%;
+    width: 100%;
+    background-color: #fe9a0d;
+    position: absolute;
+    left: 0;
+    top: -100%;
+    transition: all 0.15s ease-in;
+}
+
+#element:hover .overlay {
+    top: 0;
+}
+
+#img-block {
+    position: fixed;
+    height: 26vw;
+    width: 20vw;
+    border-radius: 25px;
+    z-index: 9999;
+    left: 60%;
+    top: 25%;
+    display: none;
+    background-size: cover;
+    background-position: center;
 }
